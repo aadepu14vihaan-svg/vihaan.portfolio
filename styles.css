@@ -182,3 +182,10 @@ footer .brand-logo{width:86px;height:68px}
  .pricing-table thead th strong{font-size:22px}
  .pricing-disclaimer{font-size:10px}
 }
+
+/* Five-column package comparison */
+.pricing-table{min-width:980px}
+.pricing-table thead th:not(.feature-head){min-width:145px}
+.pricing-disclaimer a{color:#d8b4fe;text-decoration:underline;text-underline-offset:3px}
+.pricing-disclaimer a:hover{color:#fff}
+@media(max-width:650px){.pricing-table{min-width:930px}}
