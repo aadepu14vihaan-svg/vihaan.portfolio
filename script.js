@@ -5,7 +5,7 @@ nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.cla
 const type = document.getElementById('type');
 const estimate = document.getElementById('estimate');
 const inr = n => new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(Number(n));
-type.addEventListener('change', () => { estimate.innerHTML = `${inr(type.value)} <small>starting estimate</small>`; });
+type.addEventListener('change', () => { estimate.innerHTML = Number(type.value) > 0 ? `${inr(type.value)} <small>starting estimate</small>` : `Let’s talk <small>scope and quote after discussion</small>`; });
 document.getElementById('year').textContent = new Date().getFullYear();
 document.getElementById('contactForm').addEventListener('submit', event => {
   event.preventDefault();
