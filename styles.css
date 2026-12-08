@@ -189,3 +189,140 @@ footer .brand-logo{width:86px;height:68px}
 .pricing-disclaimer a{color:#d8b4fe;text-decoration:underline;text-underline-offset:3px}
 .pricing-disclaimer a:hover{color:#fff}
 @media(max-width:650px){.pricing-table{min-width:930px}}
+
+
+/* ===== Reference-inspired light editorial portfolio theme ===== */
+:root{
+ --bg:#fbfaf7;--surface:#ffffff;--surface2:#f3f4ef;--text:#17251d;
+ --muted:#68756c;--purple:#e8a900;--pink:#e8a900;--line:rgba(28,54,38,.13);
+ --display:'Space Grotesk',sans-serif;--body:'DM Sans',sans-serif;
+}
+html{scroll-padding-top:90px}
+body{
+ color:var(--text);background:#fbfaf7;letter-spacing:0;
+}
+body:before{display:none}
+.header{
+ max-width:1120px;height:66px;margin:22px auto 0;padding:0 18px 0 22px;
+ border:1px solid rgba(27,55,37,.12);border-radius:999px;
+ background:#203f2c;box-shadow:0 10px 35px rgba(26,48,32,.10);
+}
+.brand-logo{width:88px;height:58px;filter:none}
+nav{gap:27px;color:#e9eee8;font-size:11px}
+nav a:hover{color:#ffc32e}
+.nav-cta{background:#fff;color:#203f2c!important;border:0;padding:10px 19px}
+.nav-cta:hover{background:#ffc32e;color:#203f2c!important}
+.section{max-width:1120px;padding:100px 34px}
+.hero{min-height:620px;padding-top:72px;grid-template-columns:1.05fr .95fr;gap:35px}
+.eyebrow,.kicker{color:#a97700;letter-spacing:1.7px}
+.eyebrow i{background:#e7a900;box-shadow:none}
+.hero h1,h2{color:#1c2a20;letter-spacing:-3px}
+.hero h1{font-size:clamp(52px,6vw,78px);line-height:1.03}
+.gradient{background:none;color:#d99b00;font-style:italic}
+.lead{color:#68756c;font-size:14px;line-height:1.9}
+.lead strong{color:#203f2c}
+.meta{color:#788279}
+.meta i{background:#d9a000}
+.btn{border-radius:999px;padding:13px 20px}
+.primary{background:#21452f;color:#fff;box-shadow:0 8px 22px rgba(32,63,44,.14)}
+.primary:hover{background:#dca300;box-shadow:0 10px 24px rgba(220,163,0,.2)}
+.secondary{background:#fff;border-color:rgba(32,63,44,.3);color:#21452f}
+.secondary:hover{border-color:#dca300}
+.art{height:420px}
+.art:before{background:#f4bf29;filter:blur(75px);opacity:.25}
+.orbit{border-color:rgba(33,69,47,.2)}
+.core{
+ width:245px;height:280px;border-radius:48% 48% 18px 18px;
+ background:linear-gradient(145deg,#f5bd22,#f7d66d);border:0;
+ box-shadow:0 22px 60px rgba(166,126,21,.18);transform:rotate(4deg)
+}
+.core small{color:#304735}.core strong{color:#24442e;text-shadow:none}
+.core strong span{color:#fff}
+.chip{background:#fff;border:1px solid rgba(32,63,44,.13);color:#284633;box-shadow:0 8px 25px rgba(20,40,25,.09)}
+.chip-a{top:48px;right:0}.chip-b{bottom:48px;left:0}
+.heading{margin:18px 0 38px}
+.heading h2{font-size:clamp(38px,4.7vw,56px)}
+.heading p{color:#748077}
+.muted{color:#89938c}
+.panel,.project{
+ background:#fff;border:1px solid rgba(32,63,44,.10);border-radius:12px;
+ box-shadow:0 8px 28px rgba(31,53,37,.045)
+}
+.panel{padding:25px}
+.panel:hover{border-color:rgba(205,151,0,.45);box-shadow:0 14px 35px rgba(31,53,37,.08)}
+.panel h3,.project-info h3{color:#203f2c}
+.panel p,.project-info p{color:#737e75}
+.symbol{background:#fff7dd;border:0;color:#a87900;border-radius:50%}
+.project{overflow:hidden}
+.project:hover{border-color:#e4b52e;box-shadow:0 16px 36px rgba(31,53,37,.1)}
+.project-info label{background:#f2f6ef;border-color:#dce6dc;color:#34543b}
+.tags{color:#79847b}
+.skills .panel h3{color:#a87900}
+.service-marquee{
+ overflow:hidden;white-space:nowrap;display:flex;align-items:center;justify-content:space-around;
+ gap:28px;padding:17px 24px;background:#f5bd25;color:#17291d;
+ font:700 14px var(--display);letter-spacing:.3px;
+ border-top:1px solid #e4aa12;border-bottom:1px solid #e4aa12
+}
+.service-marquee span{display:inline-block}
+.pricing-wrap{
+ border:1px solid rgba(32,63,44,.13);border-radius:13px;background:#fff;
+ box-shadow:0 12px 35px rgba(31,53,37,.06);scrollbar-color:#d7a51d #f2f1eb
+}
+.pricing-table{color:#26372b;background:#fff}
+.pricing-table th,.pricing-table td{border-bottom:1px solid rgba(32,63,44,.08)}
+.pricing-table thead th{background:#21432e}
+.pricing-table thead .feature-head{background:#e9eee8;color:#405449}
+.pricing-table .plan-name{color:#fff}
+.pricing-table thead th strong{color:#ffcf45}
+.pricing-table thead th small{color:#d6e0d6}
+.pricing-table thead th.popular{background:#f8e7a8;box-shadow:inset 1px 0 #e0b52d,inset -1px 0 #e0b52d}
+.pricing-table thead th.popular .plan-name{color:#29432f}
+.pricing-table thead th.popular strong{color:#9a6d00}
+.pricing-table thead th.popular small{color:#6f684e}
+.popular-tag{background:#f2b91e;color:#233a2a}
+.pricing-table tbody th{background:#f0f2ee;color:#3b4d40}
+.pricing-table tbody td{background:#fff;color:#425047}
+.pricing-table tbody tr:nth-child(even) th,.pricing-table tbody tr:nth-child(even) td{background:#f6f7f4}
+.pricing-table .yes{color:#2f7044}
+.pricing-table .no{color:#a0aaa2}
+.pricing-table .external{color:#526858;background:#fff8df!important}
+.pricing-disclaimer{color:#727d73}
+.pricing-disclaimer a{color:#916900}
+.estimator{
+ background:linear-gradient(115deg,#f7e8b5,#fff9e8);border:1px solid #ead38b;
+ border-radius:14px;box-shadow:0 10px 28px rgba(31,53,37,.05)
+}
+.estimator h3{color:#203f2c}
+.estimator p{color:#68756c}
+label{color:#425448}
+select,input,textarea{background:#fff;color:#24372a;border-color:rgba(32,63,44,.18);border-radius:8px}
+select:focus,input:focus,textarea:focus{border-color:#d6a51b;box-shadow:0 0 0 3px rgba(214,165,27,.13)}
+.estimate{color:#23462f}
+.estimator a{color:#8c6800}
+.note{color:#778278}
+.contact h2{color:#1c2a20}
+.contact>div>p{color:#68756c}
+.form{background:#fff;border:1px solid rgba(32,63,44,.12);border-radius:13px;box-shadow:0 12px 32px rgba(31,53,37,.06)}
+.form p{color:#788279}
+footer{border-top-color:rgba(32,63,44,.13);color:#748077}
+footer small{color:#879087}
+#menu{color:#fff;border-color:#66816d}
+@media(max-width:900px){
+ .header{margin:14px 18px 0}
+ .hero{min-height:auto;padding-top:76px}
+}
+@media(max-width:650px){
+ .header{height:62px;padding:0 15px;margin:10px 12px 0}
+ .brand-logo{width:76px;height:54px}
+ nav{background:#21432e;border-radius:0 0 14px 14px;top:61px}
+ .section{padding:72px 20px}
+ .hero{padding-top:58px}
+ .hero h1{font-size:clamp(45px,11vw,60px);letter-spacing:-2.5px}
+ .art{height:315px}
+ .core{transform:scale(.84) rotate(4deg)}
+ .heading h2{font-size:39px}
+ .service-marquee{justify-content:flex-start;gap:22px;font-size:12px;padding:14px 18px}
+ .pricing-table{min-width:930px}
+ .contact h2{font-size:46px}
+}
